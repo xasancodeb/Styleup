@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #faf6ef;          /* warm paper */
+  --ink: #21201c;         /* soft black ink */
+  --dim: #6f6a60;         /* secondary text */
+  --faint: #a8a294;       /* tertiary text */
+  --border: #e8e2d6;      /* hairline */
+  --accent: #2f6fdb;      /* civic blue */
+  --heart: #d4544f;       /* warm red */
+  --gold: #b8860b;        /* #1 of the day */
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif { font-family: Georgia, "Times New Roman", serif; letter-spacing: -0.02em; }
+.font-mono  { font-family: "SF Mono", ui-monospace, Menlo, monospace; }
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.fade-up { animation: fade-up 0.45s cubic-bezier(0.16,1,0.3,1) both; }
+
+button { cursor: pointer; }
+
+::selection { background: rgba(47,111,219,0.18); }
